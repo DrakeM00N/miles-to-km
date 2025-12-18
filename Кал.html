@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор миль</title>
+</head>
+<script>
+    function convert() {
+        const miles = document.getElementById("miles").value;
+        const kilometers = miles * 1.60934;
+
+        document.getElementById("result").innerText =
+            miles + " миль = " + kilometers.toFixed(2) + " км";
+    }
+</script>
+<body>
+    <h2>Перевод миль в километры</h2>
+<input type="number" id="miles" placeholder="Введите мили">
+  <button onclick="convert()">Перевести</button>
+<p id="result"></p>
+</body>
+</html>
